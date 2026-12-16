@@ -1,0 +1,4 @@
+*.vcd
+sim
+a.out
+.DS_Store
