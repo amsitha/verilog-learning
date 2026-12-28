@@ -19,7 +19,7 @@ Each folder has a design (`.v`) and a testbench (`tb_*.v`).
 | 10 | `10_counter4` | 4-bit counter with enable and reset |
 | 11 | `11_shift_reg` | 4-bit shift register |
 | 12 | `12_clk_div` | Clock divider (÷2, ÷4, ÷8) |
-
+| 13 | `13_seq_detect` | 101 sequence detector (FSM) |
 ## How to run
 
 ```
